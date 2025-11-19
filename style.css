@@ -1,0 +1,73 @@
+body {
+    background-color: #020408;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Courier New", monospace;
+}
+
+/* Consola estilo romántico + neón */
+.terminal {
+    color: #ffbdc9;
+    font-size: 18px;
+    text-shadow:
+        0 0 6px #ff80a6,
+        0 0 12px #ff80a6;
+    white-space: pre;
+    z-index: 1;
+}
+
+.cursor {
+    display: inline-block;
+    width: 10px;
+    background-color: #ff80a6;
+    animation: blink .8s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+/* Fondo: hojas otoñales y corazones */
+#autumn-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.leaf, .heart-burst {
+    position: absolute;
+    animation-fill-mode: forwards;
+}
+
+/* Hojas cayendo */
+@keyframes fallLeaf {
+    0% { transform: translateY(-10%) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(110%) rotate(360deg); opacity: 0.6; }
+}
+
+/* Corazón explotando */
+@keyframes explodeHeart {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(3); opacity: 0; }
+}
+/* Árbol SVG fluido */
+#tree-container {
+    position: absolute;
+    top: 10%;
+    left: 70%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+#arbol-svg {
+    width: 230px;
+    filter: drop-shadow(0 0 12px #ffb68f);
+}
