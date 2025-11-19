@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animación Romántica ASCII</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="autumn-container"></div>
+
+<pre id="console" class="terminal"></pre>
+
+<audio id="audio" autoplay>
+    <source src="musica.mp3" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+
+<div id="autumn-container"></div>   <!-- FONDO -->
+
+<!-- 🌳 Árbol SVG animado (PEGAR AQUÍ) -->
+<div id="tree-container">
+<svg id="arbol-svg" viewBox="0 0 200 250">
+
+    <!-- Tronco -->
+    <path id="tronco" d="M95,200 C90,150 110,150 105,200"
+          fill="#8B4513">
+        <animate attributeName="d"
+            dur="4s"
+            repeatCount="indefinite"
+            values="
+            M95,200 C90,150 110,150 105,200;
+            M95,200 C92,148 108,148 105,200;
+            M95,200 C90,150 110,150 105,200"
+        />
+    </path>
+
+    <!-- Copa -->
+    <g id="copa">
+        <circle cx="100" cy="100" r="55" fill="#C06A2B">
+            <animate attributeName="r" values="55;57;55" dur="4s" repeatCount="indefinite"/>
+        </circle>
+
+        <circle cx="70" cy="120" r="40" fill="#D98236">
+            <animate attributeName="r" values="40;42;40" dur="3.5s" repeatCount="indefinite"/>
+        </circle>
+
+        <circle cx="130" cy="120" r="42" fill="#E89C3E">
+            <animate attributeName="r" values="42;44;42" dur="3.8s" repeatCount="indefinite"/>
+        </circle>
+    </g>
+
+    <!-- Hojas pequeñas -->
+    <g id="hojas-pequenas">
+        <ellipse cx="75" cy="70" rx="8" ry="12" fill="#FFB347">
+            <animate attributeName="rx" values="8;9;8" dur="2s" repeatCount="indefinite"/>
+        </ellipse>
+
+        <ellipse cx="125" cy="80" rx="10" ry="14" fill="#FF8C42">
+            <animate attributeName="ry" values="14;15;14" dur="2.5s" repeatCount="indefinite"/>
+        </ellipse>
+
+        <ellipse cx="100" cy="140" rx="12" ry="18" fill="#D2691E">
+            <animate attributeName="ry" values="18;20;18" dur="3s" repeatCount="indefinite"/>
+        </ellipse>
+    </g>
+
+</svg>
+</div>
+<!-- 🌳 FIN DEL ÁRBOL -->
+
+<pre id="console" class="terminal"></pre>
+
+<audio id="audio" autoplay>
+    <source src="musica.mp3" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
